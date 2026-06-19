@@ -1,0 +1,5 @@
+# No external python packages are required to run this ranker.
+# It runs entirely on the Python Standard Library (3.8+).
+#
+# To verify the submission using the official validator:
+# (Standard Python is sufficient)

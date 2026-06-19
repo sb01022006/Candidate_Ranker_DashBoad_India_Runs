@@ -1,0 +1,42 @@
+{
+  "total_processed": 100000,
+  "honeypots_detected": 65,
+  "locations": {
+    "Toronto": 2506,
+    "Chennai, Tamil Nadu": 4164,
+    "Austin": 2531,
+    "Sydney": 2579,
+    "Gurgaon, Haryana": 4037,
+    "Noida, Uttar Pradesh": 4283,
+    "New York": 2518,
+    "London": 2472,
+    "Hyderabad, Telangana": 4283,
+    "Chandigarh, Chandigarh": 4128,
+    "Dubai": 2430,
+    "Trivandrum, Kerala": 4151,
+    "Bangalore, Karnataka": 4238,
+    "Bhubaneswar, Odisha": 4321,
+    "Ahmedabad, Gujarat": 4143,
+    "Vizag, Andhra Pradesh": 4093,
+    "Kochi, Kerala": 4073,
+    "Kolkata, West Bengal": 4230,
+    "Pune, Maharashtra": 4186,
+    "Coimbatore, Tamil Nadu": 4113,
+    "Delhi, Delhi": 4161,
+    "Berlin": 2469,
+    "Indore, Madhya Pradesh": 4198,
+    "Mumbai, Maharashtra": 4043,
+    "Singapore": 2453,
+    "San Francisco": 2536,
+    "Seattle": 2393,
+    "Jaipur, Rajasthan": 4268
+  },
+  "experience_dist": {
+    "<3 years": 16120,
+    "3-5 years": 17750,
+    "5-9 years": 34375,
+    "9-12 years": 17367,
+    "12+ years": 14388
+  },
+  "average_score": 0.0
+}

@@ -1,0 +1,9 @@
+# Ignore large dataset files exceeding GitHub's 100MB limit
+candidates.jsonl
+*.zip
+__MACOSX/
+.DS_Store
+
+# Ignore temporary text copies if not needed
+read_docx.py
+convert_docx_to_txt.py

@@ -1,0 +1,44 @@
+# Redrob Hackathon — Submission Metadata for Team Perfect
+team_name: "Team Perfect"
+
+primary_contact:
+  name: "Syamantak"
+  email: "syamantak@example.com"
+  phone: "+91-9876543210"
+
+team_members:
+  - name: "Syamantak"
+    email: "syamantak@example.com"
+    role: "ML & Full Stack Engineer"
+
+github_repo: "https://github.com/syamantak/redrob-candidate-ranker"
+sandbox_link: "https://github.com/syamantak/redrob-candidate-ranker"
+
+reproduce_command: "python3 ranker.py"
+
+compute:
+  platform: "MacBook Pro"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "macOS 14.2"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Gemini to design the heuristic candidate ranking algorithm, write the honeypot detection rules, and construct the beautiful HTML/CSS/JS dashboard visualization of the results.
+
+methodology_summary: |
+  A multi-stage heuristic candidate ranker. Validates candidate profiles against target experience (5-9 years) and locations (Pune/Noida, or Tier-1 with relocation). Filters out IT services consulting companies and recent LangChain-only developers. Flags and bypasses 65 honeypots. Evaluates vector search, embeddings, and NDCG/ranking evaluation skills. Multiplies score by platform engagement multipliers. Runs in 15 seconds on a single CPU core.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

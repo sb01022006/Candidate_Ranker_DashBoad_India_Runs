@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0077337,1,0.99,"7.0 years of experience fits the target 5-9 year range. Located in India (Kochi, Kerala) and willing to relocate."
+CAND_0055905,2,0.983,8.1 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0052328,3,0.962,"6.5 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0072688,4,0.893,"6.9 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0027691,5,0.89,"6.5 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0050454,6,0.86,"6.8 years of experience fits the target 5-9 year range. Located in Tier-1 city (Delhi, Delhi) and willing to relocate."
+CAND_0064326,7,0.834,7.6 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0007009,8,0.829,"7.9 years of experience fits the target 5-9 year range. Located in target city: Noida, Uttar Pradesh."
+CAND_0079387,9,0.816,6.9 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0036184,10,0.808,6.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0081846,11,0.781,"6.7 years of experience fits the target 5-9 year range. Located in India (Jaipur, Rajasthan) and willing to relocate."
+CAND_0040887,12,0.755,4.7 years of experience is close to the target range. Pure product company background.
+CAND_0052682,13,0.753,6.6 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0046064,14,0.747,8.9 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0069905,15,0.725,"6.6 years of experience fits the target 5-9 year range. Located in India (Bhubaneswar, Odisha) and willing to relocate."
+CAND_0017960,16,0.706,"7.7 years of experience fits the target 5-9 year range. Located in Tier-1 city (Bangalore, Karnataka) and willing to relocate."
+CAND_0083852,17,0.693,"6.0 years of experience fits the target 5-9 year range. Located in India (Ahmedabad, Gujarat) and willing to relocate."
+CAND_0060054,18,0.691,"6.4 years of experience fits the target 5-9 year range. Located in India (Jaipur, Rajasthan) and willing to relocate."
+CAND_0048558,19,0.675,"6.7 years of experience fits the target 5-9 year range. Located in target city: Noida, Uttar Pradesh."
+CAND_0046525,20,0.658,"6.1 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0089381,21,0.658,"6.0 years of experience fits the target 5-9 year range. Located in India (Vizag, Andhra Pradesh) and willing to relocate."
+CAND_0030031,22,0.657,5.7 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0004402,23,0.656,6.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0015057,24,0.653,"4.6 years of experience is close to the target range. Located in target city: Pune, Maharashtra."
+CAND_0068932,25,0.649,"5.2 years of experience fits the target 5-9 year range. Located in target city: Noida, Uttar Pradesh."
+CAND_0069638,26,0.638,"6.2 years of experience fits the target 5-9 year range. Located in Tier-1 city (Chennai, Tamil Nadu) and willing to relocate."
+CAND_0068811,27,0.632,"8.0 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0029367,28,0.624,5.7 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0053591,29,0.619,5.3 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0054394,30,0.619,"4.1 years of experience is close to the target range. Located in target city: Pune, Maharashtra."
+CAND_0020708,31,0.613,4.2 years of experience is close to the target range. Pure product company background.
+CAND_0080766,32,0.606,"8.8 years of experience fits the target 5-9 year range. Located in India (Coimbatore, Tamil Nadu) and willing to relocate."
+CAND_0010685,33,0.604,6.7 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0053527,34,0.599,7.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0081053,35,0.598,"5.4 years of experience fits the target 5-9 year range. Located in India (Chandigarh, Chandigarh) and willing to relocate."
+CAND_0078492,36,0.594,"5.1 years of experience fits the target 5-9 year range. Located in India (Kochi, Kerala) and willing to relocate."
+CAND_0058575,37,0.589,"5.8 years of experience fits the target 5-9 year range. Located in Tier-1 city (Chennai, Tamil Nadu) and willing to relocate."
+CAND_0047542,38,0.587,"5.0 years of experience fits the target 5-9 year range. Located in Tier-1 city (Chennai, Tamil Nadu) and willing to relocate."
+CAND_0011327,39,0.582,6.3 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0024990,40,0.576,5.2 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0074342,41,0.566,5.7 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0018722,42,0.565,6.6 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0088025,43,0.56,8.6 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0005260,44,0.558,"5.2 years of experience fits the target 5-9 year range. Located in Tier-1 city (Chennai, Tamil Nadu) and willing to relocate."
+CAND_0050876,45,0.556,6.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0007567,46,0.555,"6.1 years of experience fits the target 5-9 year range. Located in India (Kochi, Kerala) and willing to relocate."
+CAND_0091909,47,0.554,"6.9 years of experience fits the target 5-9 year range. Located in Tier-1 city (Bangalore, Karnataka) and willing to relocate."
+CAND_0083879,48,0.551,"7.1 years of experience fits the target 5-9 year range. Located in target city: Noida, Uttar Pradesh."
+CAND_0060472,49,0.55,"4.4 years of experience is close to the target range. Located in Tier-1 city (Chennai, Tamil Nadu) and willing to relocate."
+CAND_0093763,50,0.546,"5.0 years of experience fits the target 5-9 year range. Located in target city: Noida, Uttar Pradesh."
+CAND_0002025,51,0.545,5.9 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0054100,52,0.543,6.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0000031,53,0.538,"6.0 years of experience fits the target 5-9 year range. Located in Tier-1 city (Hyderabad, Telangana) and willing to relocate."
+CAND_0053695,54,0.525,5.8 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0008295,55,0.523,"6.5 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0066690,56,0.521,"4.8 years of experience is close to the target range. Located in Tier-1 city (Gurgaon, Haryana) and willing to relocate."
+CAND_0005649,57,0.517,"7.4 years of experience fits the target 5-9 year range. Located in Tier-1 city (Delhi, Delhi) and willing to relocate."
+CAND_0044890,58,0.509,"5.0 years of experience fits the target 5-9 year range. Located in India (Bhubaneswar, Odisha) and willing to relocate."
+CAND_0093912,59,0.501,5.3 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0072660,60,0.496,7.1 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0075249,61,0.495,6.2 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0065195,62,0.492,5.1 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0076163,63,0.492,6.9 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0037566,64,0.49,"6.9 years of experience fits the target 5-9 year range. Located in Tier-1 city (Bangalore, Karnataka) and willing to relocate."
+CAND_0043860,65,0.488,"6.1 years of experience fits the target 5-9 year range. Located in India (Bhubaneswar, Odisha) and willing to relocate."
+CAND_0015578,66,0.484,"5.4 years of experience fits the target 5-9 year range. Located in Tier-1 city (Delhi, Delhi) and willing to relocate."
+CAND_0039383,67,0.484,"7.1 years of experience fits the target 5-9 year range. Located in Tier-1 city (Gurgaon, Haryana) and willing to relocate."
+CAND_0039587,68,0.484,"6.2 years of experience fits the target 5-9 year range. Located in Tier-1 city (Mumbai, Maharashtra) and willing to relocate."
+CAND_0077067,69,0.484,5.4 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0057563,70,0.482,"6.8 years of experience fits the target 5-9 year range. Located in India (Indore, Madhya Pradesh) and willing to relocate."
+CAND_0061339,71,0.48,"4.2 years of experience is close to the target range. Located in India (Chandigarh, Chandigarh) and willing to relocate."
+CAND_0018499,72,0.477,"7.2 years of experience fits the target 5-9 year range. Located in target city: Noida, Uttar Pradesh."
+CAND_0081686,73,0.474,6.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0030348,74,0.473,"4.5 years of experience is close to the target range. Located in target city: Noida, Uttar Pradesh."
+CAND_0041610,75,0.472,"6.7 years of experience fits the target 5-9 year range. Located in India (Indore, Madhya Pradesh) and willing to relocate."
+CAND_0052335,76,0.472,6.4 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0001707,77,0.469,"5.6 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0040178,78,0.466,"5.0 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0003841,79,0.464,"5.0 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0040117,80,0.462,6.5 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0008425,81,0.457,7.8 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0058688,82,0.448,6.7 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0064270,83,0.44,"4.2 years of experience is close to the target range. Located in target city: Pune, Maharashtra."
+CAND_0062247,84,0.439,"7.3 years of experience fits the target 5-9 year range. Located in India (Kochi, Kerala) and willing to relocate."
+CAND_0089470,85,0.435,"6.5 years of experience fits the target 5-9 year range. Located in target city: Pune, Maharashtra."
+CAND_0070514,86,0.432,"5.5 years of experience fits the target 5-9 year range. Located in Tier-1 city (Bangalore, Karnataka) and willing to relocate."
+CAND_0064904,87,0.426,4.9 years of experience is close to the target range. Pure product company background.
+CAND_0065430,88,0.426,"4.4 years of experience is close to the target range. Located in Tier-1 city (Mumbai, Maharashtra) and willing to relocate."
+CAND_0046459,89,0.423,"4.5 years of experience is close to the target range. Located in target city: Pune, Maharashtra."
+CAND_0049217,90,0.423,6.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0011687,91,0.418,7.8 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0051292,92,0.418,5.2 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0000422,93,0.415,6.3 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0022614,94,0.413,6.0 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0042506,95,0.413,4.2 years of experience is close to the target range. Pure product company background.
+CAND_0011432,96,0.412,7.6 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0052744,97,0.405,4.9 years of experience is close to the target range. Pure product company background.
+CAND_0009024,98,0.401,5.2 years of experience fits the target 5-9 year range. Pure product company background.
+CAND_0073883,99,0.401,"5.3 years of experience fits the target 5-9 year range. Located in India (Chandigarh, Chandigarh) and willing to relocate."
+CAND_0041669,100,0.4,"8.0 years of experience fits the target 5-9 year range. Located in target city: Noida, Uttar Pradesh."
