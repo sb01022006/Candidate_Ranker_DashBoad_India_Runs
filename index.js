@@ -410,11 +410,6 @@ function renderTextDocs() {
   if (jdContainer && typeof JOB_DESCRIPTION_TEXT !== 'undefined') {
     jdContainer.textContent = JOB_DESCRIPTION_TEXT;
   }
-  
-  const specContainer = document.getElementById('rawSpecDocContainer');
-  if (specContainer && typeof SUBMISSION_SPEC_TEXT !== 'undefined') {
-    specContainer.textContent = SUBMISSION_SPEC_TEXT;
-  }
 }
 
 // Initialize candidate shortlist browser
