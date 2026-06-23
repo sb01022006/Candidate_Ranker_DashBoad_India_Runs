@@ -389,6 +389,7 @@ for idx, cand in enumerate(top_100):
         'profile': cand['full_profile']['profile'],
         'career_history': cand['full_profile']['career_history'],
         'skills': cand['full_profile']['skills'],
+        'education': cand['full_profile'].get('education', []),
         'redrob_signals': cand['full_profile']['redrob_signals']
     }
     top_100_json_data.append(cand_info)

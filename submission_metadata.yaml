@@ -1,18 +1,18 @@
-# Redrob Hackathon — Submission Metadata for Team Perfect
-team_name: "Team Perfect"
+# Redrob Hackathon — Submission Metadata for CodeMasters
+team_name: "CodeMasters"
 
 primary_contact:
-  name: "Syamantak"
-  email: "syamantak@example.com"
+  name: "Syamantak Banerjee"
+  email: "syamantak.banerjee.cs@gmail.com"
   phone: "+91-9876543210"
 
 team_members:
-  - name: "Syamantak"
-    email: "syamantak@example.com"
+  - name: "Syamantak Banerjee"
+    email: "syamantak.banerjee.cs@gmail.com"
     role: "ML & Full Stack Engineer"
 
-github_repo: "https://github.com/syamantak/redrob-candidate-ranker"
-sandbox_link: "https://github.com/syamantak/redrob-candidate-ranker"
+github_repo: "https://github.com/sb01022006/Candidate_Ranker_DashBoad_India_Runs"
+sandbox_link: "https://github.com/sb01022006/Candidate_Ranker_DashBoad_India_Runs"
 
 reproduce_command: "python3 ranker.py"
 

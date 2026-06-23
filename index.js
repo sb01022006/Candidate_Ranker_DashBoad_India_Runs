@@ -512,7 +512,8 @@ function filterCandidates() {
       const headline = (cand.headline || '').toLowerCase();
       const loc = (cand.location || '').toLowerCase();
       const company = (cand.current_company || '').toLowerCase();
-      matchesText = name.includes(query) || headline.includes(query) || loc.includes(query) || company.includes(query);
+      const skillsMatch = (cand.skills || []).some(s => (s.name || '').toLowerCase().includes(query));
+      matchesText = name.includes(query) || headline.includes(query) || loc.includes(query) || company.includes(query) || skillsMatch;
     }
     
     let matchesExp = true;
@@ -622,7 +623,7 @@ function renderCandidateDetails(cand) {
   });
   
   let eduHtml = '';
-  const eduList = cand.profile.education || cand.full_profile.education || [];
+  const eduList = cand.education || (cand.profile && cand.profile.education) || (cand.full_profile && cand.full_profile.education) || [];
   eduList.forEach(edu => {
     eduHtml += `
       <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); border-radius: 6px; padding: 0.85rem 1rem; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
@@ -1042,6 +1043,7 @@ function rankCandidatesJS(candidates) {
       profile: c.full_profile.profile,
       career_history: c.full_profile.career_history,
       skills: c.full_profile.skills,
+      education: c.full_profile.education || [],
       redrob_signals: c.full_profile.redrob_signals
     })),
     honeypotCount,

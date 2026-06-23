@@ -192,6 +192,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 29
       }
     ],
+    "education": [
+      {
+        "institution": "Georgia Tech",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2014,
+        "end_year": 2018,
+        "grade": "67%",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 64.6,
       "signup_date": "2024-09-24",
@@ -359,6 +370,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 1,
         "duration_months": 93
+      }
+    ],
+    "education": [
+      {
+        "institution": "Anna University",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2009,
+        "end_year": 2013,
+        "grade": "7.12 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "IIT Kharagpur",
+        "degree": "M.S.",
+        "field_of_study": "Data Science",
+        "start_year": 2002,
+        "end_year": 2005,
+        "grade": "9.14 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -540,6 +571,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 50
       }
     ],
+    "education": [
+      {
+        "institution": "VIT Vellore",
+        "degree": "B.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2013,
+        "end_year": 2016,
+        "grade": "71%",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Stanford University",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Science",
+        "start_year": 2017,
+        "end_year": 2020,
+        "grade": "82%",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 76.7,
       "signup_date": "2025-04-26",
@@ -715,6 +766,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 58,
         "duration_months": 44
+      }
+    ],
+    "education": [
+      {
+        "institution": "KIIT University",
+        "degree": "M.E.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2011,
+        "end_year": 2016,
+        "grade": "7.48 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -914,6 +976,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 42
       }
     ],
+    "education": [
+      {
+        "institution": "Thapar University",
+        "degree": "M.Sc",
+        "field_of_study": "Machine Learning",
+        "start_year": 2007,
+        "end_year": 2010,
+        "grade": "6.85 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "KIIT University",
+        "degree": "M.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2008,
+        "end_year": 2012,
+        "grade": "73%",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 96.3,
       "signup_date": "2024-09-14",
@@ -1097,6 +1179,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 17,
         "duration_months": 41
+      }
+    ],
+    "education": [
+      {
+        "institution": "Bharati Vidyapeeth",
+        "degree": "M.S.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2003,
+        "end_year": 2007,
+        "grade": "87%",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "IIT Kanpur",
+        "degree": "Ph.D",
+        "field_of_study": "Data Science",
+        "start_year": 2005,
+        "end_year": 2008,
+        "grade": "7.11 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -1283,6 +1385,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 10,
         "duration_months": 21
+      }
+    ],
+    "education": [
+      {
+        "institution": "COEP Pune",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "start_year": 2016,
+        "end_year": 2020,
+        "grade": "70%",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -1484,6 +1597,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 23,
         "duration_months": 96
+      }
+    ],
+    "education": [
+      {
+        "institution": "Symbiosis International",
+        "degree": "M.Tech",
+        "field_of_study": "Data Science",
+        "start_year": 2011,
+        "end_year": 2014,
+        "grade": "7.52 CGPA",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "Anna University",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2017,
+        "end_year": 2021,
+        "grade": "7.74 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -1708,6 +1841,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 24
       }
     ],
+    "education": [
+      {
+        "institution": "IIIT Hyderabad",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2010,
+        "end_year": 2013,
+        "grade": "8.47 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "PES University",
+        "degree": "B.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2002,
+        "end_year": 2007,
+        "grade": "7.46 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 90.2,
       "signup_date": "2025-02-16",
@@ -1906,6 +2059,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 13
       }
     ],
+    "education": [
+      {
+        "institution": "VJTI Mumbai",
+        "degree": "M.S.",
+        "field_of_study": "Computer Science",
+        "start_year": 2015,
+        "end_year": 2018,
+        "grade": "6.90 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 88.6,
       "signup_date": "2024-06-07",
@@ -2098,6 +2262,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 49
       }
     ],
+    "education": [
+      {
+        "institution": "IIT Hyderabad",
+        "degree": "B.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2006,
+        "end_year": 2009,
+        "grade": "83%",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "IIT Delhi",
+        "degree": "Ph.D",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2015,
+        "end_year": 2019,
+        "grade": "8.39 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 95.7,
       "signup_date": "2024-08-08",
@@ -2250,6 +2434,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 47,
         "duration_months": 71
+      }
+    ],
+    "education": [
+      {
+        "institution": "SRM University",
+        "degree": "B.Sc",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2016,
+        "end_year": 2021,
+        "grade": "71%",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -2422,6 +2617,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 7,
         "duration_months": 68
+      }
+    ],
+    "education": [
+      {
+        "institution": "NIT Warangal",
+        "degree": "M.E.",
+        "field_of_study": "Information Technology",
+        "start_year": 2012,
+        "end_year": 2017,
+        "grade": "6.63 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "IIT Guwahati",
+        "degree": "Ph.D",
+        "field_of_study": "Computer Science",
+        "start_year": 2014,
+        "end_year": 2017,
+        "grade": "8.49 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -2610,6 +2825,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 46,
         "duration_months": 43
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Hyderabad",
+        "degree": "M.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2003,
+        "end_year": 2006,
+        "grade": "7.18 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "BITS Pilani",
+        "degree": "B.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2012,
+        "end_year": 2017,
+        "grade": "8.90 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -2805,6 +3040,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 41
       }
     ],
+    "education": [
+      {
+        "institution": "PES University",
+        "degree": "M.E.",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2003,
+        "end_year": 2006,
+        "grade": "7.67 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 63.6,
       "signup_date": "2025-11-19",
@@ -2978,6 +3224,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 49,
         "duration_months": 58
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Sc",
+        "field_of_study": "Information Technology",
+        "start_year": 2015,
+        "end_year": 2018,
+        "grade": "9.17 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -3172,6 +3429,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 20
       }
     ],
+    "education": [
+      {
+        "institution": "SRM Chennai",
+        "degree": "Ph.D",
+        "field_of_study": "Data Science",
+        "start_year": 2002,
+        "end_year": 2007,
+        "grade": "8.92 CGPA",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "RV College of Engineering",
+        "degree": "Ph.D",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2008,
+        "end_year": 2013,
+        "grade": "85%",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 91.5,
       "signup_date": "2024-11-15",
@@ -3323,6 +3600,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 87
       }
     ],
+    "education": [
+      {
+        "institution": "RV College of Engineering",
+        "degree": "Ph.D",
+        "field_of_study": "Data Science",
+        "start_year": 2006,
+        "end_year": 2009,
+        "grade": "9.44 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 67.3,
       "signup_date": "2025-09-21",
@@ -3466,6 +3754,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 6,
         "duration_months": 32
+      }
+    ],
+    "education": [
+      {
+        "institution": "VIT Vellore",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2002,
+        "end_year": 2006,
+        "grade": "6.70 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -3646,6 +3945,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 2,
         "duration_months": 44
+      }
+    ],
+    "education": [
+      {
+        "institution": "Manipal Institute of Technology",
+        "degree": "M.S.",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2009,
+        "end_year": 2013,
+        "grade": "9.36 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "IIT Hyderabad",
+        "degree": "M.Sc",
+        "field_of_study": "Information Technology",
+        "start_year": 2017,
+        "end_year": 2020,
+        "grade": "6.85 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -3831,6 +4150,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 58,
         "duration_months": 31
+      }
+    ],
+    "education": [
+      {
+        "institution": "Christ University",
+        "degree": "Ph.D",
+        "field_of_study": "Electrical Engineering",
+        "start_year": 2006,
+        "end_year": 2010,
+        "grade": "6.63 CGPA",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "Symbiosis International",
+        "degree": "B.Tech",
+        "field_of_study": "Physics",
+        "start_year": 2004,
+        "end_year": 2007,
+        "grade": "6.52 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -4024,6 +4363,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 86
       }
     ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Sc",
+        "field_of_study": "Data Science",
+        "start_year": 2004,
+        "end_year": 2008,
+        "grade": "65%",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 81.2,
       "signup_date": "2025-07-26",
@@ -4202,6 +4552,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 14,
         "duration_months": 18
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Guwahati",
+        "degree": "M.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2003,
+        "end_year": 2008,
+        "grade": "88%",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2012,
+        "end_year": 2015,
+        "grade": "72%",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -4384,6 +4754,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 32
       }
     ],
+    "education": [
+      {
+        "institution": "Jadavpur University",
+        "degree": "M.S.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2006,
+        "end_year": 2010,
+        "grade": "8.94 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 85.1,
       "signup_date": "2025-09-10",
@@ -4536,6 +4917,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 40,
         "duration_months": 44
+      }
+    ],
+    "education": [
+      {
+        "institution": "Amity University",
+        "degree": "M.S.",
+        "field_of_study": "Electrical Engineering",
+        "start_year": 2010,
+        "end_year": 2015,
+        "grade": "75%",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -4694,6 +5086,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 0,
         "duration_months": 24
+      }
+    ],
+    "education": [
+      {
+        "institution": "PES University",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2002,
+        "end_year": 2005,
+        "grade": "86%",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -4914,6 +5317,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 22
       }
     ],
+    "education": [
+      {
+        "institution": "Thapar University",
+        "degree": "Ph.D",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2013,
+        "end_year": 2017,
+        "grade": "9.44 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "SRM Chennai",
+        "degree": "M.E.",
+        "field_of_study": "Information Technology",
+        "start_year": 2014,
+        "end_year": 2017,
+        "grade": "7.14 CGPA",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 71.4,
       "signup_date": "2025-02-26",
@@ -5107,6 +5530,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 36
       }
     ],
+    "education": [
+      {
+        "institution": "SRM University",
+        "degree": "B.Sc",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2011,
+        "end_year": 2016,
+        "grade": "6.65 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 54.7,
       "signup_date": "2024-11-19",
@@ -5273,6 +5707,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 13,
         "duration_months": 51
+      }
+    ],
+    "education": [
+      {
+        "institution": "Anna University",
+        "degree": "M.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2009,
+        "end_year": 2013,
+        "grade": "66%",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -5449,6 +5894,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 10,
         "duration_months": 15
+      }
+    ],
+    "education": [
+      {
+        "institution": "NIT Surathkal",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2018,
+        "end_year": 2022,
+        "grade": "8.24 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -5630,6 +6086,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 53,
         "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "Jadavpur University",
+        "degree": "M.Sc",
+        "field_of_study": "Machine Learning",
+        "start_year": 2006,
+        "end_year": 2009,
+        "grade": "8.17 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Symbiosis International",
+        "degree": "B.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2001,
+        "end_year": 2006,
+        "grade": "69%",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -5860,6 +6336,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 94
       }
     ],
+    "education": [
+      {
+        "institution": "RV College of Engineering",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2010,
+        "end_year": 2015,
+        "grade": "6.99 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "NIT Surathkal",
+        "degree": "M.E.",
+        "field_of_study": "Computer Science",
+        "start_year": 2018,
+        "end_year": 2021,
+        "grade": "71%",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 92.0,
       "signup_date": "2024-11-01",
@@ -6058,6 +6554,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 19
       }
     ],
+    "education": [
+      {
+        "institution": "Christ University",
+        "degree": "B.Tech",
+        "field_of_study": "Data Science",
+        "start_year": 2004,
+        "end_year": 2008,
+        "grade": "8.80 CGPA",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 70.7,
       "signup_date": "2024-06-15",
@@ -6199,6 +6706,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 11,
         "duration_months": 27
+      }
+    ],
+    "education": [
+      {
+        "institution": "Bharati Vidyapeeth",
+        "degree": "M.Sc",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2006,
+        "end_year": 2010,
+        "grade": "7.38 CGPA",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "Lovely Professional University",
+        "degree": "B.Sc",
+        "field_of_study": "Mathematics",
+        "start_year": 2018,
+        "end_year": 2022,
+        "grade": "7.62 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -6381,6 +6908,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 49,
         "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2010,
+        "end_year": 2013,
+        "grade": "8.52 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -6566,6 +7104,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 51
       }
     ],
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.E.",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2004,
+        "end_year": 2009,
+        "grade": "67%",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 58.5,
       "signup_date": "2024-10-23",
@@ -6728,6 +7277,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 48,
         "duration_months": 27
+      }
+    ],
+    "education": [
+      {
+        "institution": "Anna University",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2015,
+        "end_year": 2018,
+        "grade": "7.80 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Symbiosis International",
+        "degree": "M.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2002,
+        "end_year": 2005,
+        "grade": "7.50 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -6916,6 +7485,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 55
       }
     ],
+    "education": [
+      {
+        "institution": "Delhi College of Engineering",
+        "degree": "M.E.",
+        "field_of_study": "Computer Science",
+        "start_year": 2009,
+        "end_year": 2012,
+        "grade": "9.35 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 78.6,
       "signup_date": "2024-11-28",
@@ -7077,6 +7657,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 0,
         "duration_months": 16
+      }
+    ],
+    "education": [
+      {
+        "institution": "Lovely Professional University",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2013,
+        "end_year": 2018,
+        "grade": "8.57 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -7280,6 +7871,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 37
       }
     ],
+    "education": [
+      {
+        "institution": "Symbiosis International",
+        "degree": "M.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2013,
+        "end_year": 2018,
+        "grade": "75%",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 91.5,
       "signup_date": "2025-01-28",
@@ -7437,6 +8039,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 10,
         "duration_months": 14
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "M.Sc",
+        "field_of_study": "Machine Learning",
+        "start_year": 2004,
+        "end_year": 2009,
+        "grade": "75%",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -7614,6 +8227,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 44,
         "duration_months": 59
+      }
+    ],
+    "education": [
+      {
+        "institution": "Manipal Institute of Technology",
+        "degree": "B.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2009,
+        "end_year": 2014,
+        "grade": "7.90 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -7819,6 +8443,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 34
       }
     ],
+    "education": [
+      {
+        "institution": "COEP Pune",
+        "degree": "Ph.D",
+        "field_of_study": "Data Science",
+        "start_year": 2004,
+        "end_year": 2009,
+        "grade": "77%",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 60.3,
       "signup_date": "2025-11-25",
@@ -8006,6 +8641,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 11,
         "duration_months": 95
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIIT Bangalore",
+        "degree": "B.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2002,
+        "end_year": 2006,
+        "grade": "6.65 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -8207,6 +8853,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 29
       }
     ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "M.S.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2010,
+        "end_year": 2013,
+        "grade": "9.24 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "IIT Kharagpur",
+        "degree": "M.E.",
+        "field_of_study": "Information Technology",
+        "start_year": 2013,
+        "end_year": 2017,
+        "grade": "8.92 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 81.8,
       "signup_date": "2025-11-21",
@@ -8379,6 +9045,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 18
       }
     ],
+    "education": [
+      {
+        "institution": "Regional Technical Institute",
+        "degree": "M.Tech",
+        "field_of_study": "Machine Learning",
+        "start_year": 2016,
+        "end_year": 2021,
+        "grade": "85%",
+        "tier": "tier_4"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 78.8,
       "signup_date": "2025-05-02",
@@ -8544,6 +9221,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 92
       }
     ],
+    "education": [
+      {
+        "institution": "IIIT Bangalore",
+        "degree": "M.E.",
+        "field_of_study": "Information Technology",
+        "start_year": 2013,
+        "end_year": 2016,
+        "grade": "9.24 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 71.5,
       "signup_date": "2026-03-06",
@@ -8694,6 +9382,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 7,
         "duration_months": 51
+      }
+    ],
+    "education": [
+      {
+        "institution": "NIT Surathkal",
+        "degree": "B.Sc",
+        "field_of_study": "Information Technology",
+        "start_year": 2008,
+        "end_year": 2012,
+        "grade": "84%",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -8858,6 +9557,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 2,
         "duration_months": 11
+      }
+    ],
+    "education": [
+      {
+        "institution": "PES University",
+        "degree": "M.S.",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2014,
+        "end_year": 2017,
+        "grade": "76%",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Anna University",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2017,
+        "end_year": 2022,
+        "grade": "6.94 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -9054,6 +9773,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 44,
         "duration_months": 50
+      }
+    ],
+    "education": [
+      {
+        "institution": "NIT Warangal",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "start_year": 2014,
+        "end_year": 2019,
+        "grade": "8.32 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -9256,6 +9986,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 27
       }
     ],
+    "education": [
+      {
+        "institution": "IIIT Bangalore",
+        "degree": "M.Sc",
+        "field_of_study": "Data Science",
+        "start_year": 2012,
+        "end_year": 2016,
+        "grade": "7.58 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "IIIT Bangalore",
+        "degree": "M.S.",
+        "field_of_study": "Data Science",
+        "start_year": 2013,
+        "end_year": 2017,
+        "grade": "8.80 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 81.8,
       "signup_date": "2025-05-15",
@@ -9451,6 +10201,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 15,
         "duration_months": 17
+      }
+    ],
+    "education": [
+      {
+        "institution": "Manipal Institute of Technology",
+        "degree": "M.E.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2001,
+        "end_year": 2005,
+        "grade": "7.65 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -9658,6 +10419,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 36
       }
     ],
+    "education": [
+      {
+        "institution": "SRM University",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2002,
+        "end_year": 2006,
+        "grade": "9.16 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 83.4,
       "signup_date": "2026-01-28",
@@ -9842,6 +10614,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 9
       }
     ],
+    "education": [
+      {
+        "institution": "RV College of Engineering",
+        "degree": "M.E.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2016,
+        "end_year": 2019,
+        "grade": "6.97 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.E.",
+        "field_of_study": "Computer Science",
+        "start_year": 2011,
+        "end_year": 2016,
+        "grade": "6.68 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 51.3,
       "signup_date": "2025-03-25",
@@ -9996,6 +10788,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 24,
         "duration_months": 44
+      }
+    ],
+    "education": [
+      {
+        "institution": "Symbiosis International",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2002,
+        "end_year": 2006,
+        "grade": "89%",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "Chandigarh University",
+        "degree": "M.Tech",
+        "field_of_study": "Mathematics",
+        "start_year": 2011,
+        "end_year": 2015,
+        "grade": "7.02 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -10172,6 +10984,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 36,
         "duration_months": 50
+      }
+    ],
+    "education": [
+      {
+        "institution": "SRM Chennai",
+        "degree": "M.Sc",
+        "field_of_study": "Data Science",
+        "start_year": 2012,
+        "end_year": 2015,
+        "grade": "8.97 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -10381,6 +11204,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 19
       }
     ],
+    "education": [
+      {
+        "institution": "RV College of Engineering",
+        "degree": "Ph.D",
+        "field_of_study": "Information Technology",
+        "start_year": 2016,
+        "end_year": 2019,
+        "grade": "8.63 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 57.8,
       "signup_date": "2025-08-31",
@@ -10535,6 +11369,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 13,
         "duration_months": 26
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIIT Bangalore",
+        "degree": "B.Tech",
+        "field_of_study": "Machine Learning",
+        "start_year": 2012,
+        "end_year": 2017,
+        "grade": "9.28 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -10707,6 +11552,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 8,
         "duration_months": 52
+      }
+    ],
+    "education": [
+      {
+        "institution": "RV College of Engineering",
+        "degree": "B.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2013,
+        "end_year": 2017,
+        "grade": "6.52 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -10908,6 +11764,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 17
       }
     ],
+    "education": [
+      {
+        "institution": "SRM University",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2001,
+        "end_year": 2005,
+        "grade": "8.11 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Massachusetts Institute of Technology",
+        "degree": "B.Tech",
+        "field_of_study": "Data Science",
+        "start_year": 2003,
+        "end_year": 2006,
+        "grade": "6.77 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 76.5,
       "signup_date": "2025-11-19",
@@ -11070,6 +11946,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 37
       }
     ],
+    "education": [
+      {
+        "institution": "IIT Hyderabad",
+        "degree": "M.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2009,
+        "end_year": 2013,
+        "grade": "76%",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "NIT Warangal",
+        "degree": "M.E.",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2006,
+        "end_year": 2011,
+        "grade": "7.31 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 70.1,
       "signup_date": "2024-07-31",
@@ -11230,6 +12126,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 51,
         "duration_months": 44
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "M.Sc",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2013,
+        "end_year": 2016,
+        "grade": "7.09 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -11412,6 +12319,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 21,
         "duration_months": 46
+      }
+    ],
+    "education": [
+      {
+        "institution": "VJTI Mumbai",
+        "degree": "M.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2015,
+        "end_year": 2018,
+        "grade": "8.36 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -11600,6 +12518,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 15
       }
     ],
+    "education": [
+      {
+        "institution": "Jadavpur University",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2011,
+        "end_year": 2014,
+        "grade": "83%",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 90.6,
       "signup_date": "2024-09-30",
@@ -11762,6 +12691,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 21,
         "duration_months": 29
+      }
+    ],
+    "education": [
+      {
+        "institution": "PES University",
+        "degree": "M.E.",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2003,
+        "end_year": 2006,
+        "grade": "90%",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -11954,6 +12894,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 58
       }
     ],
+    "education": [
+      {
+        "institution": "NIT Trichy",
+        "degree": "B.E.",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2006,
+        "end_year": 2009,
+        "grade": "7.87 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "NIT Surathkal",
+        "degree": "Ph.D",
+        "field_of_study": "Machine Learning",
+        "start_year": 2013,
+        "end_year": 2016,
+        "grade": "8.15 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 88.0,
       "signup_date": "2026-01-17",
@@ -12141,6 +13101,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 32
       }
     ],
+    "education": [
+      {
+        "institution": "IISc Bangalore",
+        "degree": "B.Sc",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2009,
+        "end_year": 2012,
+        "grade": "8.09 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 89.0,
       "signup_date": "2024-11-11",
@@ -12300,6 +13271,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 2,
         "duration_months": 36
+      }
+    ],
+    "education": [
+      {
+        "institution": "Tier-3 Engineering College",
+        "degree": "M.Tech",
+        "field_of_study": "Machine Learning",
+        "start_year": 2010,
+        "end_year": 2014,
+        "grade": "8.07 CGPA",
+        "tier": "tier_4"
       }
     ],
     "redrob_signals": {
@@ -12477,6 +13459,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 43
       }
     ],
+    "education": [
+      {
+        "institution": "Georgia Tech",
+        "degree": "Ph.D",
+        "field_of_study": "Computer Science",
+        "start_year": 2016,
+        "end_year": 2021,
+        "grade": "6.62 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Sc",
+        "field_of_study": "Information Technology",
+        "start_year": 2014,
+        "end_year": 2019,
+        "grade": "9.49 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 55.7,
       "signup_date": "2025-02-13",
@@ -12652,6 +13654,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 40
       }
     ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "degree": "M.E.",
+        "field_of_study": "Computer Science",
+        "start_year": 2014,
+        "end_year": 2018,
+        "grade": "7.89 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "Amity University",
+        "degree": "B.E.",
+        "field_of_study": "Information Technology",
+        "start_year": 2019,
+        "end_year": 2022,
+        "grade": "7.31 CGPA",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 85.3,
       "signup_date": "2025-10-10",
@@ -12825,6 +13847,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 0,
         "duration_months": 23
+      }
+    ],
+    "education": [
+      {
+        "institution": "VJTI Mumbai",
+        "degree": "B.Sc",
+        "field_of_study": "Data Science",
+        "start_year": 2006,
+        "end_year": 2010,
+        "grade": "7.58 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -13018,6 +14051,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 12,
         "duration_months": 19
+      }
+    ],
+    "education": [
+      {
+        "institution": "Massachusetts Institute of Technology",
+        "degree": "B.Sc",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2013,
+        "end_year": 2017,
+        "grade": "6.54 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "NIT Surathkal",
+        "degree": "M.S.",
+        "field_of_study": "Data Science",
+        "start_year": 2017,
+        "end_year": 2021,
+        "grade": "69%",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -13220,6 +14273,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 12
       }
     ],
+    "education": [
+      {
+        "institution": "IIT Kanpur",
+        "degree": "M.S.",
+        "field_of_study": "Data Science",
+        "start_year": 2017,
+        "end_year": 2020,
+        "grade": "79%",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 57.2,
       "signup_date": "2024-11-10",
@@ -13397,6 +14461,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 35,
         "duration_months": 94
+      }
+    ],
+    "education": [
+      {
+        "institution": "VIT Vellore",
+        "degree": "M.Sc",
+        "field_of_study": "Information Technology",
+        "start_year": 2002,
+        "end_year": 2006,
+        "grade": "72%",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Jadavpur University",
+        "degree": "B.E.",
+        "field_of_study": "Information Technology",
+        "start_year": 2015,
+        "end_year": 2019,
+        "grade": "9.21 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -13603,6 +14687,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 36
       }
     ],
+    "education": [
+      {
+        "institution": "SRM University",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2008,
+        "end_year": 2011,
+        "grade": "8.92 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Lovely Professional University",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Science",
+        "start_year": 2014,
+        "end_year": 2017,
+        "grade": "8.10 CGPA",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 53.9,
       "signup_date": "2025-10-19",
@@ -13768,6 +14872,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 72
       }
     ],
+    "education": [
+      {
+        "institution": "Jadavpur University",
+        "degree": "B.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2003,
+        "end_year": 2007,
+        "grade": "7.78 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 73.9,
       "signup_date": "2025-08-01",
@@ -13928,6 +15043,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 38,
         "duration_months": 55
+      }
+    ],
+    "education": [
+      {
+        "institution": "Generic State University",
+        "degree": "B.Sc",
+        "field_of_study": "MBA",
+        "start_year": 2006,
+        "end_year": 2011,
+        "grade": "8.11 CGPA",
+        "tier": "tier_4"
+      },
+      {
+        "institution": "Christ University",
+        "degree": "Ph.D",
+        "field_of_study": "Electrical Engineering",
+        "start_year": 2007,
+        "end_year": 2011,
+        "grade": "6.68 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -14108,6 +15243,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 56
       }
     ],
+    "education": [
+      {
+        "institution": "Manipal Institute of Technology",
+        "degree": "Ph.D",
+        "field_of_study": "Information Technology",
+        "start_year": 2015,
+        "end_year": 2018,
+        "grade": "7.63 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 66.7,
       "signup_date": "2025-05-06",
@@ -14282,6 +15428,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 31
       }
     ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "M.E.",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2004,
+        "end_year": 2007,
+        "grade": "7.02 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 48.6,
       "signup_date": "2024-03-17",
@@ -14433,6 +15590,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 5,
         "duration_months": 68
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "Ph.D",
+        "field_of_study": "Computer Science",
+        "start_year": 2001,
+        "end_year": 2006,
+        "grade": "83%",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -14630,6 +15798,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 65
       }
     ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "degree": "M.S.",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2005,
+        "end_year": 2009,
+        "grade": "6.54 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 57.2,
       "signup_date": "2024-11-12",
@@ -14810,6 +15989,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 3,
         "duration_months": 39
+      }
+    ],
+    "education": [
+      {
+        "institution": "Massachusetts Institute of Technology",
+        "degree": "M.Tech",
+        "field_of_study": "Machine Learning",
+        "start_year": 2008,
+        "end_year": 2012,
+        "grade": "8.71 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -15000,6 +16190,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 38
       }
     ],
+    "education": [
+      {
+        "institution": "SRM Chennai",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2017,
+        "end_year": 2021,
+        "grade": "6.56 CGPA",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 70.1,
       "signup_date": "2026-04-15",
@@ -15182,6 +16383,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 66
       }
     ],
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "M.E.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2015,
+        "end_year": 2019,
+        "grade": "8.59 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "COEP Pune",
+        "degree": "B.Sc",
+        "field_of_study": "Information Technology",
+        "start_year": 2005,
+        "end_year": 2009,
+        "grade": "7.53 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 57.2,
       "signup_date": "2024-09-05",
@@ -15355,6 +16576,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 17
       }
     ],
+    "education": [
+      {
+        "institution": "UC Berkeley",
+        "degree": "M.Tech",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2014,
+        "end_year": 2017,
+        "grade": "8.16 CGPA",
+        "tier": "tier_1"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 84.1,
       "signup_date": "2024-04-02",
@@ -15525,6 +16757,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 55,
         "duration_months": 47
+      }
+    ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "degree": "M.S.",
+        "field_of_study": "Information Technology",
+        "start_year": 2012,
+        "end_year": 2015,
+        "grade": "8.31 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "Amity University",
+        "degree": "Ph.D",
+        "field_of_study": "Information Technology",
+        "start_year": 2005,
+        "end_year": 2009,
+        "grade": "7.78 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -15704,6 +16956,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 22
       }
     ],
+    "education": [
+      {
+        "institution": "RV College of Engineering",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2005,
+        "end_year": 2009,
+        "grade": "9.12 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Jadavpur University",
+        "degree": "M.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2016,
+        "end_year": 2020,
+        "grade": "8.92 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 69.6,
       "signup_date": "2026-05-10",
@@ -15870,6 +17142,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 5,
         "duration_months": 45
+      }
+    ],
+    "education": [
+      {
+        "institution": "Anna University",
+        "degree": "M.E.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2003,
+        "end_year": 2008,
+        "grade": "7.15 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Manipal Institute of Technology",
+        "degree": "B.E.",
+        "field_of_study": "Information Technology",
+        "start_year": 2004,
+        "end_year": 2009,
+        "grade": "7.00 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -16045,6 +17337,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 22
       }
     ],
+    "education": [
+      {
+        "institution": "Generic State University",
+        "degree": "M.Sc",
+        "field_of_study": "Electronics",
+        "start_year": 2015,
+        "end_year": 2020,
+        "grade": "6.60 CGPA",
+        "tier": "tier_4"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 70.6,
       "signup_date": "2024-03-20",
@@ -16198,6 +17501,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 28,
         "duration_months": 59
+      }
+    ],
+    "education": [
+      {
+        "institution": "Christ University",
+        "degree": "Ph.D",
+        "field_of_study": "Machine Learning",
+        "start_year": 2001,
+        "end_year": 2006,
+        "grade": "67%",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -16359,6 +17673,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 39,
         "duration_months": 67
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "Ph.D",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2009,
+        "end_year": 2014,
+        "grade": "9.10 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -16536,6 +17861,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 39
       }
     ],
+    "education": [
+      {
+        "institution": "Manipal Institute of Technology",
+        "degree": "B.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2017,
+        "end_year": 2021,
+        "grade": "9.18 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "Jadavpur University",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "start_year": 2009,
+        "end_year": 2013,
+        "grade": "9.31 CGPA",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 50.6,
       "signup_date": "2024-06-18",
@@ -16689,6 +18034,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 19,
         "duration_months": 27
+      }
+    ],
+    "education": [
+      {
+        "institution": "SRM Chennai",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2016,
+        "end_year": 2021,
+        "grade": "8.67 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -16870,6 +18226,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 49,
         "duration_months": 41
+      }
+    ],
+    "education": [
+      {
+        "institution": "Thapar University",
+        "degree": "M.Tech",
+        "field_of_study": "Computer Science",
+        "start_year": 2003,
+        "end_year": 2006,
+        "grade": "8.83 CGPA",
+        "tier": "tier_2"
+      },
+      {
+        "institution": "PES University",
+        "degree": "B.Tech",
+        "field_of_study": "Statistics",
+        "start_year": 2012,
+        "end_year": 2015,
+        "grade": "7.52 CGPA",
+        "tier": "tier_2"
       }
     ],
     "redrob_signals": {
@@ -17070,6 +18446,26 @@ const TOP_100_CANDIDATES = [
         "duration_months": 49
       }
     ],
+    "education": [
+      {
+        "institution": "Amity University",
+        "degree": "B.Tech",
+        "field_of_study": "Machine Learning",
+        "start_year": 2008,
+        "end_year": 2011,
+        "grade": "9.26 CGPA",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "PES University",
+        "degree": "M.E.",
+        "field_of_study": "Computer Science",
+        "start_year": 2003,
+        "end_year": 2008,
+        "grade": "65%",
+        "tier": "tier_2"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 83.3,
       "signup_date": "2024-08-13",
@@ -17255,6 +18651,17 @@ const TOP_100_CANDIDATES = [
         "duration_months": 39
       }
     ],
+    "education": [
+      {
+        "institution": "Bharati Vidyapeeth",
+        "degree": "M.Sc",
+        "field_of_study": "Data Science",
+        "start_year": 2005,
+        "end_year": 2008,
+        "grade": "9.07 CGPA",
+        "tier": "tier_3"
+      }
+    ],
     "redrob_signals": {
       "profile_completeness_score": 85.8,
       "signup_date": "2025-04-20",
@@ -17420,6 +18827,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "intermediate",
         "endorsements": 10,
         "duration_months": 18
+      }
+    ],
+    "education": [
+      {
+        "institution": "Chandigarh University",
+        "degree": "M.E.",
+        "field_of_study": "Data Science",
+        "start_year": 2005,
+        "end_year": 2010,
+        "grade": "8.39 CGPA",
+        "tier": "tier_3"
+      },
+      {
+        "institution": "IIT Guwahati",
+        "degree": "M.Sc",
+        "field_of_study": "Computer Science",
+        "start_year": 2007,
+        "end_year": 2012,
+        "grade": "6.85 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -17596,6 +19023,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "expert",
         "endorsements": 28,
         "duration_months": 72
+      }
+    ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "M.E.",
+        "field_of_study": "Machine Learning",
+        "start_year": 2010,
+        "end_year": 2015,
+        "grade": "73%",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
@@ -17799,6 +19237,17 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 2,
         "duration_months": 55
+      }
+    ],
+    "education": [
+      {
+        "institution": "Lovely Professional University",
+        "degree": "M.E.",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2005,
+        "end_year": 2008,
+        "grade": "9.42 CGPA",
+        "tier": "tier_3"
       }
     ],
     "redrob_signals": {
@@ -18012,6 +19461,26 @@ const TOP_100_CANDIDATES = [
         "proficiency": "advanced",
         "endorsements": 37,
         "duration_months": 18
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Guwahati",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2006,
+        "end_year": 2010,
+        "grade": "7.04 CGPA",
+        "tier": "tier_1"
+      },
+      {
+        "institution": "IIT Guwahati",
+        "degree": "B.E.",
+        "field_of_study": "Computer Engineering",
+        "start_year": 2007,
+        "end_year": 2012,
+        "grade": "6.87 CGPA",
+        "tier": "tier_1"
       }
     ],
     "redrob_signals": {
