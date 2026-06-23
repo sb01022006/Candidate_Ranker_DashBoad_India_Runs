@@ -19,9 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // Set default dataset as active
   loadDataset('hackathon');
   
-  // Render text documents
-  renderTextDocs();
-  
   // Initialize landing page actions
   initLandingPageActions();
   
@@ -404,13 +401,7 @@ function animateLocationBars() {
   });
 }
 
-// Load raw docs into details view
-function renderTextDocs() {
-  const jdContainer = document.getElementById('rawJdDocContainer');
-  if (jdContainer && typeof JOB_DESCRIPTION_TEXT !== 'undefined') {
-    jdContainer.textContent = JOB_DESCRIPTION_TEXT;
-  }
-}
+
 
 // Initialize candidate shortlist browser
 function initCandidateExplorer() {
