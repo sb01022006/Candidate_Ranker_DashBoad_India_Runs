@@ -6,14 +6,14 @@ This script is designed for a **2.5 to 3-minute screen-share walkthrough** of yo
 
 ## 🎙️ Section 1: Introduction & Problem Statement
 * **Duration**: 0:00 - 0:30 (30 seconds)
-* **Visuals**: Open the browser showing the landing tab of the dashboard at `http://localhost:8500`. Hover your mouse over the dashboard header and title.
+* **Visuals**: Open the browser showing the landing tab of the dashboard at your live GitHub Pages URL: `https://sb01022006.github.io/Candidate_Ranker_DashBoad_India_Runs/`. Hover your mouse over the header and title.
 
 > **What to Say**:
-> "Hi everyone, I'm Syamantak, representing Team **team_perfect**. Today, I'm excited to present our submission for the Redrob Data & AI Challenge: the **Redrob AI Candidate Discovery & Ranking Platform**.
+> "Hi everyone, I'm Syamantak, representing Team **CodeMasters**. Today, I'm excited to present our submission for the Redrob Data & AI Challenge: the **Redrob AI Candidate Discovery & Ranking Platform**.
 > 
-> Traditional recruiter workflows rely heavily on static keyword filters. This leads to two massive issues: first, recruiters miss top-tier candidates who don't stuff their resumes with buzzwords; and second, systems get tricked by fraudulent profiles or 'honeypots'. 
+> Recruiters go through hundreds of profiles and still often miss the right person—not because the talent isn't there, but because traditional keyword filters can't see what actually matters. 
 > 
-> To solve this, we built a production-ready, multi-dimensional ranking pipeline that evaluates career history depth, verified skills, and platform engagement, while filtering out suspicious profiles with 100% precision."
+> To solve this, we built an AI system that ranks candidates the way a great recruiter would—not by matching keywords, but by actually understanding who fits the role. Our multi-dimensional offline pipeline analyzes the full picture—evaluating career history, verified skills, and platform engagement—while filtering out suspicious profiles or 'honeypots' with 100% precision."
 
 ---
 
@@ -22,11 +22,11 @@ This script is designed for a **2.5 to 3-minute screen-share walkthrough** of yo
 * **Visuals**: Scroll down the main Dashboard tab to show the global statistics (100k pool, 65 honeypots blocked, 100 shortlist size). Hover over the "Experience Distribution" chart and the "Top Talent Locations" progress bars.
 
 > **What to Say**:
-> "Let's start with the web dashboard, running fully client-side on local port `8500`. The interface uses a clean, modern glassmorphic theme. 
+> "Let's start with our interactive web dashboard, hosted live on GitHub Pages. The interface uses a clean, modern glassmorphic theme. 
 > 
 > Here on the main screen, we can see the global candidate pool metrics. Our backend successfully processed the entire pool of **100,000 candidates** and instantly isolated **65 honeypots** with impossible timelines. 
 > 
-> Below that, recruiters can see at a glance the overall experience distribution of the pool—highlighting our target 5-to-9 years experience sweet-spot—along side the talent location breakdown across Tier-1 cities in India."
+> Below that, recruiters can see at a glance the overall experience distribution of the pool—highlighting our target 5-to-9 years experience sweet-spot—alongside the talent location breakdown across Tier-1 cities in India."
 
 ---
 
